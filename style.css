@@ -1,0 +1,24 @@
+body{
+ background-color: beige;
+}   
+div{
+    border: solid 2px rgb(173, 119, 17);
+    width: 40%;
+    margin: 50px auto;
+    padding: 30px;
+    text-align: center;
+    
+}
+ table{
+    width: 50%;
+    border-collapse: collapse;
+ }
+ th,td { 
+border: 2px solid black;
+padding: 3px;
+text-align: center;
+
+ }
+ th{
+    background-color: blanchedalmond;
+ }
